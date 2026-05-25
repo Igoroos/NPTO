@@ -26,6 +26,7 @@ class Program {
             File.AppendAllText("wyniki.txt", odpowiedzi[0] + " " + odpowiedzi[1] + " " + procent + "%\n");
         }
         srednia /= linie.Length;
+        Console.WriteLine("Oto statystyki:");
         Console.WriteLine("Srednia: " + srednia + "%");
         Console.WriteLine("Najlepszy wynik: " + najlepszy + "%");
         Console.WriteLine("Najgorszy wynik: " + najgorszy + "%");
